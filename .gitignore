@@ -1,0 +1,19 @@
+.venv*/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+checkpoints/
+*.pt
+*.safetensors
+*.bin
+*.joblib
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# The dataset isn't ours to publish: keep it, and files that list its words or rows, local.
+data/
+results/*/heldout_vocab.json
+results/*/oof.csv
+results/val_predictions.csv
